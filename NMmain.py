@@ -1,4 +1,4 @@
-import NMtcpdump, NMdhcpserver, NMsnmp, NMgithub
+import NMtcpdump, NMdhcp, NMsnmp, NMgithub
 import sys
 
 def _dispatch(mod, argv):
